@@ -1,39 +1,39 @@
 # Learnings
 
-Dieser Kopf erklärt den Ablauf und ist in allen Projekten gleich; `tools/update.py` im v6-Repo hält ihn aktuell. Projekteinträge stehen unter der Markierung weiter unten.
+This header explains the workflow and is the same in every project; `tools/update.py` in the v6 repo keeps it current. Project entries go below the marker further down.
 
-## So arbeiten wir
+## How we work
 
-Hierher gehören Stellen, an denen der **Harness** (Core oder ein Skill) nicht so funktioniert hat, wie er soll, und offene Fragen dazu an Felix. Normale Projektfehler gehören nicht hierher.
+This file is for places where the **harness** (core or a skill) did not work as intended, and for open questions about it to Felix. Ordinary project bugs do not belong here.
 
 ```text
-Fehler beim Arbeiten
- ├─ Ursache im Projektcode ──────────▶ einfach fixen, kein Eintrag
- ├─ Ursache in einem Skill ──────────▶ lokal weiterarbeiten: Abweichung als Projektregel unter die Linie in AGENTS.md
- │                                     + Eintrag hier. Kleiner, eindeutiger Skill-Fehler: direkt im v6-Repo korrigieren
- └─ Ursache im Core (Arbeitsweise) ──▶ nie im Projekt ändern, nur Eintrag hier
+Problem while working
+ ├─ cause in project code ───────▶ just fix it, no entry
+ ├─ cause in a skill ────────────▶ keep working locally: deviation as a project rule below the line in AGENTS.md
+ │                                 + entry here. Small, unambiguous skill bug: fix it directly in the v6 repo
+ └─ cause in the core (workflow) ▶ never change it in the project, only an entry here
 ```
 
-| | Wo |
+| | Where |
 |---|---|
-| **Bleibt lokal** | Projektregeln unter der Linie in `AGENTS.md`, `harness/PROJECT.md`, Specs, Code |
-| **Kommt hierher** | Vorschläge für Core oder Skills, Konflikte zwischen Skills, Fragen an Felix |
-| **Wird übernommen** | in der Sichtung im Repo `agentic-harness-v6`, etwa wöchentlich oder ab drei offenen Einträgen: `python3 tools/learnings.py` zeigt die offenen Einträge aller Projekte. Übernommen wird nach „Reviewing and adopting learnings“ in der `AGENTS.md` des v6-Repos: einordnen, knapp formulieren, Prüfschleife (sinnvoll, keine Wiederholung, präzise, richtig eingeordnet, ufert nicht aus, prüfbar), erst dann übernehmen |
+| **Stays local** | project rules below the line in `AGENTS.md`, `harness/PROJECT.md`, specs, code |
+| **Comes here** | proposals for core or skills, conflicts between skills, questions to Felix |
+| **Gets adopted** | in the review in the `agentic-harness-v6` repo, roughly weekly or from three open entries: `python3 tools/learnings.py` shows the open entries of all projects. Adoption follows "Reviewing and adopting learnings" in the v6 repo's `AGENTS.md`: classify, draft briefly, review loop (makes sense, no repetition, precise, correctly placed, stays focused, checkable), only then adopt |
 
-Status: `offen` → `übernommen (v6 <commit>)` · `lokal belassen` · `verworfen`. Nach der Sichtung löscht der Agent erledigte Einträge im Projekt und entfernt Projektregeln, die v6 jetzt selbst löst; die Geschichte steht im v6-Commit. In den Core kommt nur, was sich in mindestens zwei Projekten bewährt hat.
+Status: `open` → `adopted (v6 <commit>)` · `kept local` · `rejected`. After the review the agent deletes finished entries in the project and removes project rules that v6 now covers; the history lives in the v6 commit. Only what has proven itself in at least two projects goes into the core.
 
-**Für den Agenten im Projekt:** Zu Beginn einer Aufgabe die offenen Einträge kurz prüfen und einen Eintrag, der die Aufgabe berührt, kurz ansprechen. Neue Einträge im Format unten, neueste oben; keine Secrets, keine Gesprächsprotokolle, keine bestätigten Regeln behaupten. **Im v6-Repo:** vor Harness-Arbeit `python3 tools/learnings.py` ausführen und neue Einträge mit Felix sichten.
+**For the agent in the project:** At the start of a task, briefly check the open entries and mention an entry that touches the task. New entries in the format below, newest first; no secrets, no conversation logs, no claims of confirmed rules. **In the v6 repo:** run `python3 tools/learnings.py` before harness work and review new entries with Felix.
 
 ## Format
 
 ```markdown
-## JJJJ-MM-TT · Kurztitel · offen
-- **Ziel:** core | skill:<name> | projekt
-- **Für Felix:** ja/nein; wenn ja, welche Entscheidung er treffen muss
-- **Beobachtet:** was passiert ist und was erwartet war
-- **Lokal gelöst:** wie weitergearbeitet wurde (Projektregel, Commit) oder „nicht gelöst“
-- **Vorschlag für v6:** konkrete Änderung und betroffene Datei
-- **Beleg:** Datei, Commit oder Test
+## YYYY-MM-DD · Short title · open
+- **Target:** core | skill:<name> | project
+- **For Felix:** yes/no; if yes, which decision he has to make
+- **Observed:** what happened and what was expected
+- **Solved locally:** how work continued (project rule, commit) or "not solved"
+- **Proposal for v6:** concrete change and affected file
+- **Evidence:** file, commit or test
 ```
 
 <!-- learnings:entries · Einträge unter dieser Zeile, neueste oben -->
