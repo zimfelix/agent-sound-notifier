@@ -25,9 +25,9 @@ Read `harness/PROJECT.md` first. This file defines the working agreement, not an
 - Work autonomously until the agreed checks pass or a genuine blocker requires input. After repeated failures, change the hypothesis; don't loop blindly or stop merely after an arbitrary number of edits.
 - Before handoff/context loss, update ONE active work record (spec/idea, otherwise PROJECT): done, remaining, next authorized action or genuine blocker, and entry command. PROJECT links to it. On continuation, match it against actual git/code state and resume that work; a green baseline check alone is not completion. Report checks/limits and any migration/recovery or human action still needed. Don't claim completion with missing required evidence.
 
-At task start, check open entries in `harness/learnings.md`; record harness problems there as its header says, never as self-authorized rewrites of these rules. Project rules go below the harness marker line; updates never change them. If `harness/harness-update.md` exists, raise it briefly at the next task, agree the step, apply it, then delete the file.
+At task start, check open entries in `harness/learnings.md` (in a shared repository: the root `learnings.md` it points to); record harness problems there as its header says, never as self-authorized rewrites of these rules. Project rules go below the harness marker line; updates never change them. If `harness/harness-update.md` exists, raise it briefly at the next task, agree the step, apply it, then delete the file.
 
-<!-- harness-v6@722cf8b · project rules below; tools/update.py never changes them -->
+<!-- harness-v6@8d599a6 · project rules below; tools/update.py never changes them -->
 
 ## Project rules
 
